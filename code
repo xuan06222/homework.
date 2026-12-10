@@ -1,0 +1,7 @@
+def welcome():
+    print("Hello GitHub!")
+    print("这是我在AI时代的代码修养课程的作业")
+    name = input("请输入你的名字：")
+    print(f"欢迎你，{name}！让我们一起学习代码与AI。")
+if__name__ == "__main__":
+    welcome()
